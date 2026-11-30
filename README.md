@@ -38,8 +38,8 @@ This project implements a real-time IoT sensor monitoring system using a **FRDM-
 
 | File | Target | Description |
 |------|--------|-------------|
-| `SEDProject.c` | FRDM-K64F | Main firmware — reads sensors, controls LED, communicates with ESP32 via UART3 using interrupt-driven RX |
-| `esp32.ino` | ESP32 | WiFi web server — hosts the dashboard, serves JSON API, relays LED commands to FRDM via UART |
+| `SEDProject.c` | FRDM-K64F | Main firmware: reads sensors, controls LED, communicates with ESP32 via UART3 using interrupt-driven RX |
+| `esp32.ino` | ESP32 | WiFi web server: hosts the dashboard, serves JSON API, relays LED commands to FRDM via UART |
 
 ## Features
 
